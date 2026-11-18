@@ -110,5 +110,54 @@
   "p_roadmap": "Los planes, las decisiones de diseño y el progreso se registran como lista de verificación en ROADMAP.md. Los elementos sin marcar son planes, no funciones de la versión actual.",
   "p_license": "El proyecto se distribuye bajo la [Mozilla Public License 2.0]({{ license_url }}). El diseño de las funciones sigue la documentación pública de PowerToys PowerRename y no contiene su código ni sus recursos.",
   "text_link_powerrename": "Documentación de PowerToys PowerRename (referencia de funciones)",
-  "p_instruction_docs": "Consulte la [documentación de AutoJs6]({{ docs_batch_rename_url }}) para la API de scripts y la [página del proyecto]({{ repo_url }}) para las notas de desarrollo."
+  "instruction_p_what": "Batch Rename añade a AutoJs6 el cambio de nombre por lotes: renombre varios archivos y carpetas a la vez con buscar y reemplazar, expresiones regulares, contadores, variables de fecha, metadatos de fotos y conversión de caracteres chinos a pinyin. Cada elemento se puede previsualizar antes de renombrar, y un lote se puede deshacer después. El plugin no tiene icono en el escritorio y se usa desde el gestor de archivos de AutoJs6 o desde los scripts.",
+  "instruction_h3_start": "Primeros pasos",
+  "instruction_start_steps": [
+    "Compruebe que este plugin está activado en el Centro de plugins de AutoJs6.",
+    "En el gestor de archivos de AutoJs6, mantenga pulsado para empezar a seleccionar, seleccione los archivos o carpetas que desea renombrar y toque \"Renombrar por lotes\" en la barra de selección.",
+    "Escriba en \"Buscar\" y \"Reemplazar con\"; la vista previa muestra al instante el nombre anterior y el nuevo de cada elemento. Desmarque un elemento para excluirlo.",
+    "Cuando todo sea correcto, toque \"Renombrar\". Si el resultado no es el esperado, toque \"Deshacer el último lote\" en la barra superior para recuperar los nombres anteriores."
+  ],
+  "instruction_h3_features": "Funciones principales",
+  "instruction_features": [
+    "**Puntos de entrada**: también puede elegir \"Renombrar por lotes los elementos del interior\" en el menú de una carpeta, o \"Renombrar por lotes...\" en el menú del cuadro de diálogo de cambio de nombre.",
+    "**Buscar y reemplazar**: texto simple o \"Expresiones regulares\", con \"Distinguir mayúsculas\" y \"Todas las coincidencias\"; \"Aplicar a\" ofrece \"Solo nombre\", \"Solo extensión\" o \"Nombre y extensión\".",
+    "**Variables de reemplazo**: tras activar \"Contadores\", \"Variables de fecha y hora\" o \"Cadenas aleatorias\" en \"Ámbito y formato\", \"Reemplazar con\" admite variables como `${start=1;padding=3}` y `$YYYY`.",
+    "**Chino a pinyin**: \"Caracteres chinos a pinyin\" en \"Limpieza del nombre\" convierte los caracteres chinos del nuevo nombre, con opciones de tonos, separadores y solo iniciales; la variable `${pinyin}` inserta el pinyin del nombre anterior.",
+    "**Metadatos de fotos**: con \"Variables de metadatos\" activado, las fotos se pueden nombrar por fecha de captura, cámara, apertura, GPS, etc., por ejemplo `$DATE_TAKEN_YYYY`; los elementos sin metadatos se señalan.",
+    "**Orden en los nombres**: \"Formato del texto\" cambia mayúsculas y minúsculas; \"Limpieza del nombre\" ofrece además \"Ancho completo a medio ancho\", \"Reemplazar los caracteres no permitidos\", \"Quitar los espacios de los extremos\", \"Continuar la numeración tras los nombres existentes\", etc.",
+    "**Conflictos**: \"Cuando un nombre nuevo está en uso\" ofrece \"No renombrar mientras haya conflictos\", \"Omitir los elementos en conflicto\", \"Añadir un número\" o \"Reemplazar el elemento existente\"; los elementos reemplazados van a la Papelera de AutoJs6.",
+    "**Preajustes**: el menú \"Preajustes\" de la barra superior carga un preajuste; \"Guardar opciones como preajuste...\" y \"Administrar preajustes...\" permiten guardar, renombrar, eliminar, importar y exportar preajustes.",
+    "**Deshacer e historial**: \"Historial de cambios de nombre\" en el menú \"Más opciones\" abre la página de historial de AutoJs6, donde se pueden ver, deshacer o eliminar lotes anteriores."
+  ],
+  "instruction_h3_script": "Uso en scripts",
+  "instruction_p_script": "Los scripts usan `files.batchRename`. `plan` solo calcula un plan sin modificar ningún archivo; revíselo y después páselo a `apply`:",
+  "instruction_p_script_undo": "`files.batchRename(paths, options)` equivale a `plan` seguido de `apply`, y su resultado se puede pasar a `undo`:",
+  "instruction_script_notes": [
+    "La opción `preset` hace referencia a un preajuste de nombres guardado en el plugin; las demás opciones indicadas se aplican encima.",
+    "En `replace`, un `$` seguido de letras se interpreta como variable de fecha; escriba `$$` para un `$` literal, o establezca `dateTime: false`.",
+    "Las llamadas lanzan un error cuando el plugin está desactivado o es incompatible; compruébelo antes con `files.batchRename.isAvailable()`.",
+    "En Bun, use `host.files.batchRename` tras activar `batchrename.control` en la página de ajustes del plugin Bun Runtime."
+  ],
+  "instruction_h3_requirements": "Requisitos",
+  "instruction_requirements": [
+    "Android {{ min_android_version }} o posterior, AutoJs6 {{ required_host_version_name }} o posterior.",
+    "El plugin no necesita permiso de almacenamiento: solo calcula los nombres nuevos, y AutoJs6 realiza el cambio de nombre, la comprobación de conflictos y el registro para deshacer."
+  ],
+  "instruction_h3_faq": "Preguntas frecuentes",
+  "instruction_faq": [
+    {
+      "q": "Motivos por los que algunos elementos no se renombran",
+      "a": "Un elemento no se renombra cuando su nombre nuevo coincide con el de otro elemento, ya está en uso, está vacío o contiene caracteres que el almacenamiento no permite; la vista previa indica el motivo. Los archivos modificados después de listarse también se omiten, para no sobrescribir los cambios más recientes."
+    },
+    {
+      "q": "Motivos por los que deshacer no recupera todos los elementos",
+      "a": "Los elementos modificados, movidos o eliminados después del cambio de nombre no se recuperan. Cada origen conserva por defecto solo los 20 lotes más recientes, y los anteriores ya no se pueden deshacer; cámbielo a 50 o 100 con \"Lotes conservados por origen\" en el menú de la página \"Historial de cambios de nombre\"."
+    },
+    {
+      "q": "Motivos por los que no hay icono en el escritorio",
+      "a": "El plugin no tiene una entrada propia. AutoJs6 lo detecta automáticamente, y todo se hace en el gestor de archivos de AutoJs6 o en los scripts."
+    }
+  ],
+  "instruction_p_more": "Consulte [Documentación de AutoJs6 > Cambio de nombre por lotes]({{ docs_batch_rename_url }}) para todas las opciones, variables y valores devueltos, y la [página del proyecto]({{ repo_url }}) para más información."
 }
