@@ -220,7 +220,10 @@ dependencies {
     implementation(libs.compose.activity)
     implementation(libs.compose.ui.tooling.preview)
     debugImplementation(libs.compose.ui.tooling)
-    debugImplementation(libs.compose.ui.test.manifest)
+    // No ui-test-manifest: the Compose tests use createEmptyComposeRule and launch the real activities, while
+    // ui-test-manifest would merge an exported androidx.activity.ComponentActivity into the debug APK.
+    // zh-CN: 不引入 ui-test-manifest: Compose 测试用 createEmptyComposeRule 启动真实的页面, 而 ui-test-manifest 会往
+    // debug APK 合并一个导出的 androidx.activity.ComponentActivity.
 
     testImplementation(libs.junit)
     androidTestImplementation(libs.test.ext.junit)
