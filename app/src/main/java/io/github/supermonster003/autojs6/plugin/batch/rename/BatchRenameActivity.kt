@@ -11,6 +11,7 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import io.github.supermonster003.autojs6.plugin.batch.rename.explorer.ExplorerRequestParser
 import io.github.supermonster003.autojs6.plugin.batch.rename.explorer.ExplorerRequestResult
+import io.github.supermonster003.autojs6.plugin.batch.rename.ui.ApplicationNightModeSync
 import io.github.supermonster003.autojs6.plugin.batch.rename.ui.BatchRenameScreen
 import io.github.supermonster003.autojs6.plugin.batch.rename.ui.BatchRenameTheme
 import io.github.supermonster003.autojs6.plugin.batch.rename.ui.BatchRenameViewModel
@@ -31,6 +32,7 @@ class BatchRenameActivity : ComponentActivity() {
 
     override fun attachBaseContext(newBase: Context) {
         appearance = HostAppearance.load(newBase)
+        ApplicationNightModeSync.sync(newBase, appearance)
         super.attachBaseContext(appearance.wrap(newBase))
     }
 

@@ -225,6 +225,12 @@ Los planes, las decisiones de diseño y el progreso se registran como lista de v
 
 ******
 
+#### v1.1.3
+
+_2026/12/01_
+
+- `Corrección` Cuando la apariencia del plugin no coincidía con la del sistema (por ejemplo, un sistema claro con el plugin siguiendo un AutoJs6 oscuro), un arranque en frío mostraba primero el modo y el idioma del sistema y luego saltaba a los del plugin. Ahora el plugin recuerda el último idioma, modo y color de tema de AutoJs6, así que la primera pantalla de un arranque en frío ya los usa; en Android 12 y posteriores además comunica su apariencia al sistema, así que desde el segundo inicio después de instalarlo la pantalla de inicio también la usa desde el principio (en Android 11 y anteriores la pantalla de inicio sigue al sistema)
+
 #### v1.1.2
 
 _2026/11/07_
@@ -238,19 +244,6 @@ _2026/10/16_
 
 - `Aviso` Requiere AutoJs6 6.8.0 (5455) o posterior
 - `Corrección` En algunos sistemas (como la página de información de la aplicación de ColorOS) el icono de la aplicación aparecía sobre un fondo negro y apenas se distinguía
-
-#### v1.1.0
-
-_2026/10/16_
-
-- `Aviso` Requiere AutoJs6 6.8.0 (5455) o posterior
-- `Función` Pinyin: "Caracteres chinos a pinyin" en "Limpieza del nombre" y la variable `${pinyin}`, con tonos, separador de sílabas, mayúsculas y solo iniciales opcionales; los caracteres con varias lecturas se resuelven por palabras
-- `Función` Variables de metadatos de fotos: nombrar fotos por fecha de captura, cámara, objetivo, apertura, velocidad de obturación, ISO, GPS y más, 25 valores en total; las filas sin metadatos se marcan (active "Variables de metadatos" en "Ámbito y formato")
-- `Función` Preajustes con nombre: guardar las opciones actuales como preajuste y cargarlo con un toque, renombrar, eliminar, importar y exportar preajustes con archivos o el portapapeles (acceso: botón "Preajustes" de la barra superior)
-- `Función` Historial de cambios de nombre: ver, buscar, deshacer o eliminar en AutoJs6 los lotes del gestor de archivos y de los scripts, y fijar cuántos lotes se guardan (acceso: "Más opciones" de la barra superior > "Historial de cambios de nombre")
-- `Función` Pinyin, metadatos de fotos, preajustes con nombre y cálculo de nombres sin archivos para la API de scripts files.batchRename de AutoJs6
-- `Mejora` Nuevo icono del plugin
-- `Mejora` "Borrar el historial" del menú "Más opciones" de la barra superior pasa a llamarse "Borrar usados recientemente" para no confundirlo con "Historial de cambios de nombre"
 
 ##### Para más historial de versiones
 
