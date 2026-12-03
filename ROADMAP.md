@@ -1,5 +1,7 @@
 # Batch Rename Roadmap
 
+> 本项目已于 2026-12 停止维护, 附录 G 中暂缓的事项没有实施.
+
 更新日期: 2026-10-15
 
 本文是 `AutoJs6-Plugin-Batch-Rename` (显示名 `Batch Rename`; 参照 [PowerToys PowerRename](https://github.com/microsoft/PowerToys/tree/main/src/modules/powerrename) 的功能集与交互, 为 AutoJs6 文件管理器与脚本提供批量重命名能力; 脚本侧挂载为 `files.batchRename`, 无启动器图标) 的可执行状态表.
