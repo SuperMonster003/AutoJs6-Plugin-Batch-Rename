@@ -69,4 +69,4 @@ console.log(undone.state, undone.counts.restored);
 
 外掛沒有獨立入口, 由 AutoJs6 自動發現, 全部操作都在 AutoJs6 的檔案管理器或指令碼中進行.
 
-完整的選項, 變數與傳回值見 [AutoJs6 文件 > 批次重新命名](https://docs.autojs6.com/#/files?id=m-batchrename), 其他資訊見 [專案主頁](https://github.com/SuperMonster003/AutoJs6-Plugin-Batch-Rename).
+完整的選項, 變數與傳回值見 [AutoJs6 文件 > 批次重新命名](https://supermonster003.github.io/AutoJs6-Documentation/#/files?id=m-batchrename), 其他資訊見 [專案主頁](https://github.com/SuperMonster003/AutoJs6-Plugin-Batch-Rename).

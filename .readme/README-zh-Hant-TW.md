@@ -110,7 +110,7 @@ Batch Rename 外掛程式為 AutoJs6 提供批次重新命名能力, 功能參�
 
 ******
 
-腳本透過 AutoJs6 的 `files.batchRename` 使用同一個引擎, 完整說明見 [AutoJs6 文件](https://docs.autojs6.com/#/files?id=m-batchrename):
+腳本透過 AutoJs6 的 `files.batchRename` 使用同一個引擎, 完整說明見 [AutoJs6 文件](https://supermonster003.github.io/AutoJs6-Documentation/#/files?id=m-batchrename):
 
 ```javascript
 let plan = files.batchRename.plan("/sdcard/DCIM/Camera", {

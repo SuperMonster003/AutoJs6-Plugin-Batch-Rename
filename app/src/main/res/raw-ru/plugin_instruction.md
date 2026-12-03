@@ -69,4 +69,4 @@ console.log(undone.state, undone.counts.restored);
 
 У плагина нет собственной точки входа. AutoJs6 находит его автоматически, а все действия выполняются в файловом менеджере AutoJs6 или в скриптах.
 
-Все параметры, переменные и возвращаемые значения описаны в [документации AutoJs6 > Пакетное переименование](https://docs.autojs6.com/#/files?id=m-batchrename), другие сведения см. на [странице проекта](https://github.com/SuperMonster003/AutoJs6-Plugin-Batch-Rename).
+Все параметры, переменные и возвращаемые значения описаны в [документации AutoJs6 > Пакетное переименование](https://supermonster003.github.io/AutoJs6-Documentation/#/files?id=m-batchrename), другие сведения см. на [странице проекта](https://github.com/SuperMonster003/AutoJs6-Plugin-Batch-Rename).

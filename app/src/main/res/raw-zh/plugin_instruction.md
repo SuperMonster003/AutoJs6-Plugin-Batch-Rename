@@ -69,4 +69,4 @@ console.log(undone.state, undone.counts.restored);
 
 插件没有独立入口, 由 AutoJs6 自动发现, 全部操作都在 AutoJs6 的文件管理器或脚本中进行.
 
-完整的选项, 变量与返回值见 [AutoJs6 文档 > 批量重命名](https://docs.autojs6.com/#/files?id=m-batchrename), 其他信息见 [项目主页](https://github.com/SuperMonster003/AutoJs6-Plugin-Batch-Rename).
+完整的选项, 变量与返回值见 [AutoJs6 文档 > 批量重命名](https://supermonster003.github.io/AutoJs6-Documentation/#/files?id=m-batchrename), 其他信息见 [项目主页](https://github.com/SuperMonster003/AutoJs6-Plugin-Batch-Rename).

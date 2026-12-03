@@ -69,4 +69,4 @@ console.log(undone.state, undone.counts.restored);
 
 لا يملك المكون مدخلا خاصا به. يكتشفه AutoJs6 تلقائيا, وتتم جميع العمليات في مدير الملفات في AutoJs6 أو في السكربتات.
 
-راجع [وثائق AutoJs6 > إعادة التسمية الدفعية](https://docs.autojs6.com/#/files?id=m-batchrename) لجميع الخيارات والمتغيرات والقيم المعادة, و [صفحة المشروع](https://github.com/SuperMonster003/AutoJs6-Plugin-Batch-Rename) لمعلومات أخرى.
+راجع [وثائق AutoJs6 > إعادة التسمية الدفعية](https://supermonster003.github.io/AutoJs6-Documentation/#/files?id=m-batchrename) لجميع الخيارات والمتغيرات والقيم المعادة, و [صفحة المشروع](https://github.com/SuperMonster003/AutoJs6-Plugin-Batch-Rename) لمعلومات أخرى.

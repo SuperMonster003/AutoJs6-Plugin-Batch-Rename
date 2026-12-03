@@ -69,4 +69,4 @@ Les éléments modifiés, déplacés ou supprimés après le renommage ne sont p
 
 Le plugin n'a pas d'entrée propre. AutoJs6 le découvre automatiquement, et tout se fait dans le gestionnaire de fichiers d'AutoJs6 ou dans les scripts.
 
-Toutes les options, variables et valeurs de retour sont décrites dans [Documentation AutoJs6 > Renommage par lot](https://docs.autojs6.com/#/files?id=m-batchrename); les autres informations se trouvent sur la [page du projet](https://github.com/SuperMonster003/AutoJs6-Plugin-Batch-Rename).
+Toutes les options, variables et valeurs de retour sont décrites dans [Documentation AutoJs6 > Renommage par lot](https://supermonster003.github.io/AutoJs6-Documentation/#/files?id=m-batchrename); les autres informations se trouvent sur la [page du projet](https://github.com/SuperMonster003/AutoJs6-Plugin-Batch-Rename).

@@ -110,7 +110,7 @@ Batch Rename 插件为 AutoJs6 提供批量重命名能力, 功能参照 PowerTo
 
 ******
 
-脚本通过 AutoJs6 的 `files.batchRename` 使用同一个引擎, 完整说明见 [AutoJs6 文档](https://docs.autojs6.com/#/files?id=m-batchrename):
+脚本通过 AutoJs6 的 `files.batchRename` 使用同一个引擎, 完整说明见 [AutoJs6 文档](https://supermonster003.github.io/AutoJs6-Documentation/#/files?id=m-batchrename):
 
 ```javascript
 let plan = files.batchRename.plan("/sdcard/DCIM/Camera", {

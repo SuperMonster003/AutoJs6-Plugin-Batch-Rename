@@ -69,4 +69,4 @@ console.log(undone.state, undone.counts.restored);
 
 プラグインには独自の入口がありません. AutoJs6 が自動的に検出し, すべての操作は AutoJs6 のファイルマネージャーまたはスクリプトで行います.
 
-すべてのオプション, 変数, 戻り値は [AutoJs6 ドキュメント > 一括名前変更](https://docs.autojs6.com/#/files?id=m-batchrename) を, その他の情報は [プロジェクトホームページ](https://github.com/SuperMonster003/AutoJs6-Plugin-Batch-Rename) を参照してください.
+すべてのオプション, 変数, 戻り値は [AutoJs6 ドキュメント > 一括名前変更](https://supermonster003.github.io/AutoJs6-Documentation/#/files?id=m-batchrename) を, その他の情報は [プロジェクトホームページ](https://github.com/SuperMonster003/AutoJs6-Plugin-Batch-Rename) を参照してください.

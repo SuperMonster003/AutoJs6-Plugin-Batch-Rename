@@ -110,7 +110,7 @@ Batch Rename 플러그인은 PowerToys의 [PowerRename](https://learn.microsoft.
 
 ******
 
-스크립트에서는 AutoJs6 의 `files.batchRename` 으로 같은 엔진을 사용합니다. 자세한 내용은 [AutoJs6 문서](https://docs.autojs6.com/#/files?id=m-batchrename)를 참고하세요:
+스크립트에서는 AutoJs6 의 `files.batchRename` 으로 같은 엔진을 사용합니다. 자세한 내용은 [AutoJs6 문서](https://supermonster003.github.io/AutoJs6-Documentation/#/files?id=m-batchrename)를 참고하세요:
 
 ```javascript
 let plan = files.batchRename.plan("/sdcard/DCIM/Camera", {

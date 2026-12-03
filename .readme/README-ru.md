@@ -110,7 +110,7 @@
 
 ******
 
-Скрипты используют тот же механизм через `files.batchRename` в AutoJs6; полное описание см. в [документации AutoJs6](https://docs.autojs6.com/#/files?id=m-batchrename):
+Скрипты используют тот же механизм через `files.batchRename` в AutoJs6; полное описание см. в [документации AutoJs6](https://supermonster003.github.io/AutoJs6-Documentation/#/files?id=m-batchrename):
 
 ```javascript
 let plan = files.batchRename.plan("/sdcard/DCIM/Camera", {

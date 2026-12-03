@@ -69,4 +69,4 @@ Items changed, moved or deleted after renaming are not restored. Each source kee
 
 The plugin has no entry of its own. AutoJs6 discovers it automatically, and everything is done in the AutoJs6 file manager or in scripts.
 
-See [AutoJs6 documentation > Batch rename](https://docs.autojs6.com/#/files?id=m-batchrename) for all options, variables and return values, and the [project homepage](https://github.com/SuperMonster003/AutoJs6-Plugin-Batch-Rename) for other information.
+See [AutoJs6 documentation > Batch rename](https://supermonster003.github.io/AutoJs6-Documentation/#/files?id=m-batchrename) for all options, variables and return values, and the [project homepage](https://github.com/SuperMonster003/AutoJs6-Plugin-Batch-Rename) for other information.

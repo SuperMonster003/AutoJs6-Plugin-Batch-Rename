@@ -69,4 +69,4 @@ console.log(undone.state, undone.counts.restored);
 
 플러그인에는 별도의 진입점이 없습니다. AutoJs6 가 자동으로 찾아내며, 모든 작업은 AutoJs6 의 파일 관리자나 스크립트에서 합니다.
 
-모든 옵션, 변수, 반환값은 [AutoJs6 문서 > 일괄 이름 바꾸기](https://docs.autojs6.com/#/files?id=m-batchrename) 를, 기타 정보는 [프로젝트 홈페이지](https://github.com/SuperMonster003/AutoJs6-Plugin-Batch-Rename) 를 참고하세요.
+모든 옵션, 변수, 반환값은 [AutoJs6 문서 > 일괄 이름 바꾸기](https://supermonster003.github.io/AutoJs6-Documentation/#/files?id=m-batchrename) 를, 기타 정보는 [프로젝트 홈페이지](https://github.com/SuperMonster003/AutoJs6-Plugin-Batch-Rename) 를 참고하세요.

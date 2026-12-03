@@ -69,4 +69,4 @@ Los elementos modificados, movidos o eliminados después del cambio de nombre no
 
 El plugin no tiene una entrada propia. AutoJs6 lo detecta automáticamente, y todo se hace en el gestor de archivos de AutoJs6 o en los scripts.
 
-Consulte [Documentación de AutoJs6 > Cambio de nombre por lotes](https://docs.autojs6.com/#/files?id=m-batchrename) para todas las opciones, variables y valores devueltos, y la [página del proyecto](https://github.com/SuperMonster003/AutoJs6-Plugin-Batch-Rename) para más información.
+Consulte [Documentación de AutoJs6 > Cambio de nombre por lotes](https://supermonster003.github.io/AutoJs6-Documentation/#/files?id=m-batchrename) para todas las opciones, variables y valores devueltos, y la [página del proyecto](https://github.com/SuperMonster003/AutoJs6-Plugin-Batch-Rename) para más información.

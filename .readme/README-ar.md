@@ -110,7 +110,7 @@
 
 ******
 
-تستخدم السكربتات المحرك نفسه عبر `files.batchRename` في AutoJs6; راجع [وثائق AutoJs6](https://docs.autojs6.com/#/files?id=m-batchrename) للمرجع الكامل:
+تستخدم السكربتات المحرك نفسه عبر `files.batchRename` في AutoJs6; راجع [وثائق AutoJs6](https://supermonster003.github.io/AutoJs6-Documentation/#/files?id=m-batchrename) للمرجع الكامل:
 
 ```javascript
 let plan = files.batchRename.plan("/sdcard/DCIM/Camera", {

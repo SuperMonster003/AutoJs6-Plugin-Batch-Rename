@@ -110,7 +110,7 @@ The replacement text can contain the following variables:
 
 ******
 
-Scripts use the same engine through `files.batchRename` of AutoJs6; see the [AutoJs6 documentation](https://docs.autojs6.com/#/files?id=m-batchrename) for the full reference:
+Scripts use the same engine through `files.batchRename` of AutoJs6; see the [AutoJs6 documentation](https://supermonster003.github.io/AutoJs6-Documentation/#/files?id=m-batchrename) for the full reference:
 
 ```javascript
 let plan = files.batchRename.plan("/sdcard/DCIM/Camera", {

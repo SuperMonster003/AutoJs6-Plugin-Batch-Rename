@@ -110,7 +110,7 @@ Batch Rename プラグインは, PowerToys の [PowerRename](https://learn.micro
 
 ******
 
-スクリプトからは AutoJs6 の `files.batchRename` で同じエンジンを使えます. 詳細は [AutoJs6 ドキュメント](https://docs.autojs6.com/#/files?id=m-batchrename) を参照してください:
+スクリプトからは AutoJs6 の `files.batchRename` で同じエンジンを使えます. 詳細は [AutoJs6 ドキュメント](https://supermonster003.github.io/AutoJs6-Documentation/#/files?id=m-batchrename) を参照してください:
 
 ```javascript
 let plan = files.batchRename.plan("/sdcard/DCIM/Camera", {
